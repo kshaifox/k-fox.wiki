@@ -14,6 +14,8 @@ This is my text.
 
 Welcome to the k-fox wiki!
 
+[kfox@advantagers.com](mailto:kfox@advantagers.com)
+
 # Overview
 Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
 # Instructions
