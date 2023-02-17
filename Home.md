@@ -10,8 +10,6 @@ This is my text.
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
-
-![](https://github.com/kshaifox/k-fox/blob/main/2023-02-14%2010_49_41-Greenshot.png)
 ### Header 3
 
 Welcome to the k-fox wiki!
@@ -33,6 +31,8 @@ When writing your pages, make sure you keep the different types of information c
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+
+![](https://github.com/kshaifox/k-fox/blob/main/2023-02-14%2010_49_41-Greenshot.png)
 
 ## Concept
 ### Summary
